@@ -1,0 +1,12 @@
+/.agents/
+/.aws/
+/.codex/
+/.kaggle/
+/data/
+/submissions/
+.env
+.env.*
+kaggle.json
+access_token
+__pycache__/
+.ipynb_checkpoints/
