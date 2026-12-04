@@ -26,6 +26,8 @@ You can also download `train.csv` and `test.csv` from the [competition Data tab]
 
 In JupyterLab, run all cells using the Python kernel from `research`. If you open the notebook in your IDE, select the `research` kernel there. The notebook reports accuracy on a stratified 20% validation split, then refits on all labeled data and writes `titanic/submissions/baseline.csv`. Upload that file with **Submit Predictions** on the competition page when you're ready. Running the final cell again replaces the generated CSV at that path.
 
+Run [the XGBoost notebook](titanic/xgboost.ipynb) with the same kernel to compare validation accuracy on the same split. It writes `titanic/submissions/xgboost.csv`.
+
 ## Competition folders
 
 Give each challenge its own folder at the project root, using the slug from its Kaggle URL. Keep code and notes in that folder, put downloads in `data/`, and write predictions to `submissions/`. Git ignores both subfolders.
@@ -33,6 +35,7 @@ Give each challenge its own folder at the project root, using the slug from its 
 ```text
 titanic/
 ├── baseline.ipynb
+├── xgboost.ipynb
 ├── data/
 └── submissions/
 ```
