@@ -15,15 +15,24 @@ The environment in this workspace is ready. To install the tested project depend
 
 1. Join [Titanic on Kaggle](https://www.kaggle.com/competitions/titanic) and accept its rules.
 2. Sign in with the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md#authentication) by running `kaggle auth login`.
-3. Run these commands from the repository root.
+3. Download the data and open the notebook from the repository root.
 
 ```bash
-kaggle competitions download titanic -p data/titanic --unzip
-python competitions/titanic/baseline.py
+kaggle competitions download titanic -p titanic/data --unzip
+jupyter lab titanic/baseline.ipynb
 ```
 
-You can also download `train.csv` and `test.csv` from the [competition Data tab](https://www.kaggle.com/competitions/titanic/data) and place both in `data/titanic/`.
+You can also download `train.csv` and `test.csv` from the [competition Data tab](https://www.kaggle.com/competitions/titanic/data) and place both in `titanic/data/`.
 
-The script reports accuracy on a stratified 20% validation split, then refits on all labeled data and writes `submissions/titanic/baseline.csv`. Upload that file with **Submit Predictions** on the competition page when you're ready. Rerunning the script replaces the generated CSV at that path.
+In JupyterLab, run all cells using the Python kernel from `research`. If you open the notebook in your IDE, select the `research` kernel there. The notebook reports accuracy on a stratified 20% validation split, then refits on all labeled data and writes `titanic/submissions/baseline.csv`. Upload that file with **Submit Predictions** on the competition page when you're ready. Running the final cell again replaces the generated CSV at that path.
 
-For another competition, put its code in `competitions/<slug>/`, its downloaded data in `data/<slug>/`, and its generated submissions in `submissions/<slug>/`. Git ignores the data and submission directories.
+## Competition folders
+
+Give each challenge its own folder at the project root, using the slug from its Kaggle URL. Keep code and notes in that folder, put downloads in `data/`, and write predictions to `submissions/`. Git ignores both subfolders.
+
+```text
+titanic/
+├── baseline.ipynb
+├── data/
+└── submissions/
+```

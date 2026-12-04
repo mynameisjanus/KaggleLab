@@ -2,8 +2,8 @@
 /.aws/
 /.codex/
 /.kaggle/
-/data/
-/submissions/
+/*/data/
+/*/submissions/
 .env
 .env.*
 kaggle.json
