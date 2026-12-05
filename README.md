@@ -11,7 +11,7 @@ If your shell can't find `conda` on this machine, run `source ~/miniconda3/etc/p
 
 The environment in this workspace is ready. To install the tested project dependencies into another copy of `research`, run `python -m pip install -r requirements.txt` after activating it.
 
-## First competition
+## Titanic
 
 1. Join [Titanic on Kaggle](https://www.kaggle.com/competitions/titanic) and accept its rules.
 2. Sign in with the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md#authentication) by running `kaggle auth login`.
@@ -27,6 +27,10 @@ You can also download `train.csv` and `test.csv` from the [competition Data tab]
 In JupyterLab, run all cells using the Python kernel from `research`. If you open the notebook in your IDE, select the `research` kernel there. The notebook reports accuracy on a stratified 20% validation split, then refits on all labeled data and writes `titanic/submissions/baseline.csv`. Upload that file with **Submit Predictions** on the competition page when you're ready. Running the final cell again replaces the generated CSV at that path.
 
 Run [the XGBoost notebook](titanic/xgboost.ipynb) with the same kernel to compare validation accuracy on the same split. It writes `titanic/submissions/xgboost.csv`.
+
+## Squares in Squares
+
+[Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares/overview) asks for compact, non-overlapping packings of unit squares. Open `squares-in-squares/baseline.ipynb` in the `research` kernel to generate and score an axis-aligned grid packing for all 1,000 puzzles. The notebook writes `squares-in-squares/submissions/grid.csv` and runs without a data download.
 
 ## Competition folders
 
